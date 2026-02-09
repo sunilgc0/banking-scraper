@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2025 Sunil Gowdru
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+ACADEMIC USE NOTICE:
+
+This software is developed for academic research purposes as part of a doctoral 
+dissertation at the University of the Cumberlands. When using this software or 
+its derivatives in academic work, please cite:
+
+Gowdru, S. (2025). Banking Research Data Scraper: A toolkit for collecting 
+digital transformation and regulatory performance data from U.S. Bank Holding 
+Companies. GitHub. https://github.com/[your-username]/banking-research-scraper
+
+---
+
+DATA SOURCE COMPLIANCE:
+
+Users must comply with the terms of service and usage policies of all data sources:
+
+1. SEC EDGAR: https://www.sec.gov/privacy.htm#security
+2. Federal Reserve: https://www.federalreserve.gov/privacy.htm
+3. FRED API: https://research.stlouisfed.org/docs/api/terms_of_use.html
+4. FFIEC CDR: https://cdr.ffiec.gov/
+
+Users are responsible for ensuring their use complies with applicable laws,
+regulations, and institutional review board (IRB) requirements.
